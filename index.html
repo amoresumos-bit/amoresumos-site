@@ -4,8 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Amo Resumos · Resumos de Enfermagem em Português de Portugal</title>
-<meta name="description" content="Sebentas e resumos de enfermagem em português de Portugal, feitos por quem estuda enfermagem. Packs de Anatomia, Fisiologia e Feridas.">
-<link rel="icon" href="logo.png">
+<meta name="description" content="Sebentas e resumos de enfermagem em português de Portugal, feitos por quem estuda enfermagem. Packs de Anatomia e Fisiologia, ECG, Feridas, Terapêutica de Urgência e mais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
@@ -38,15 +37,17 @@
   .btn:hover{transform:translateY(-2px)}
   .btn-cheio{background:var(--lilas-escuro);color:#fff}
   .btn-linha{border:2px solid var(--lilas);color:var(--lilas-escuro);background:#fff}
-  .hero-logo{justify-self:center;width:min(300px,80%);aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 20px 50px rgba(107,79,160,.18);display:grid;place-items:center;overflow:hidden;border:8px solid #fff}
+  .hero-logo{justify-self:center;width:min(300px,80%);aspect-ratio:1;border-radius:28px;background:#fff;box-shadow:0 20px 50px rgba(107,79,160,.18);display:grid;place-items:center;overflow:hidden;border:8px solid #fff}
   .hero-logo img{width:100%;height:100%;object-fit:cover}
 
   section{padding:64px 0}
   h2{font-family:"Fraunces",serif;font-size:2rem;color:var(--lilas-escuro);margin-bottom:10px}
   .intro{color:var(--suave);max-width:620px;margin-bottom:36px}
 
-  .produtos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .produtos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
   .cartao{background:#fff;border-radius:20px;padding:28px;border:1px solid #f0e4f2;display:flex;flex-direction:column}
+  .capa{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;margin-bottom:16px;background:var(--rosa)}
+  .loja-toda{text-align:center;margin-top:32px}
   .cartao .tipo{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--rosa-forte);margin-bottom:8px}
   .cartao h3{font-family:"Fraunces",serif;font-size:1.35rem;margin-bottom:10px}
   .cartao p{color:var(--suave);flex:1;margin-bottom:18px}
@@ -79,7 +80,7 @@
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#"><img src="logo.png" alt="Logótipo Amo Resumos">Amo Resumos</a>
+    <a class="marca" href="#"><img src="logo.png" alt="Logótipo Amo Resumos" onerror="this.remove()">Amo Resumos</a>
     <nav>
       <a href="#sebentas">Sebentas</a>
       <a href="#sobre">Sobre</a>
@@ -100,7 +101,7 @@
           <a class="btn btn-linha" href="https://www.instagram.com/amo.resumos.pt/" target="_blank" rel="noopener">Seguir no Instagram</a>
         </div>
       </div>
-      <div class="hero-logo"><img src="logo.png" alt="Enfermeira mascote da Amo Resumos"></div>
+      <div class="hero-logo"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k80f1dhl1nt26c5d2t35jekq1a.png" alt="Sebentas Amo Resumos"></div>
     </div>
   </div>
 
@@ -111,40 +112,95 @@
       <div class="produtos">
 
         <article class="cartao">
+          <img class="capa" src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k80dj1ag9rn1qgcccdh4lh7t1a.png" alt="Capa de Pack Anatomia" loading="lazy">
           <span class="tipo">Pack · 12 sebentas</span>
           <h3>Pack Anatomia</h3>
-          <p>Os sistemas do corpo humano, um a um, com esquemas e o essencial para chegares à frequência confiante.</p>
+          <p>Do esqueleto aos sistemas, em mais de 580 páginas ilustradas.</p>
           <div class="preco">29,90 €</div>
           <div class="lojas">
-            <!-- SUBSTITUIR "#" pelos links reais do produto -->
-            <a href="#" target="_blank" rel="noopener">Comprar na Hotmart</a>
-            <a href="#" target="_blank" rel="noopener">Comprar na Payhip</a>
+            <a href="https://payhip.com/b/I2zog" target="_blank" rel="noopener">Comprar</a>
           </div>
         </article>
 
         <article class="cartao">
+          <img class="capa" src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k80g0vofvh71ekjjms17bbgaa1a.png" alt="Capa de Pack Fisiologia" loading="lazy">
           <span class="tipo">Pack · 17 sebentas</span>
           <h3>Pack Fisiologia</h3>
-          <p>Como o corpo funciona, explicado de forma simples e ligada à prática de enfermagem.</p>
+          <p>Da célula aos sistemas, em mais de 900 páginas ilustradas.</p>
           <div class="preco">29,90 € <s>49 €</s></div>
           <div class="lojas">
-            <a href="#" target="_blank" rel="noopener">Comprar na Hotmart</a>
-            <a href="#" target="_blank" rel="noopener">Comprar na Payhip</a>
+            <a href="https://payhip.com/b/MYZ9i" target="_blank" rel="noopener">Comprar</a>
           </div>
         </article>
 
         <article class="cartao">
-          <span class="tipo">E-book</span>
-          <h3>Feridas, do olhar à decisão</h3>
-          <p>Da avaliação da ferida à escolha do tratamento: um guia prático para o estágio e para o dia a dia.</p>
-          <div class="preco">16 €</div>
+          <img class="capa" src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k80f1dhl1nt26c5d2t35jekq1a.png" alt="Capa de Pack Completo" loading="lazy">
+          <span class="tipo">Pack · 5 sebentas</span>
+          <h3>Pack Completo</h3>
+          <p>Mais de 750 páginas para acompanhar o curso, do 1.º ano ao ensino clínico.</p>
+          <div class="preco">29,90 €</div>
           <div class="lojas">
-            <a href="#" target="_blank" rel="noopener">Comprar na Hotmart</a>
-            <a href="#" target="_blank" rel="noopener">Comprar na Payhip</a>
+            <a href="https://payhip.com/b/udT6q" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </article>
+
+        <article class="cartao">
+          <img class="capa" src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k8007c50dj71nuk88n66m1ke01a.png" alt="Capa de Terapêutica de Urgência Ilustrada" loading="lazy">
+          <span class="tipo">Sebenta</span>
+          <h3>Terapêutica de Urgência Ilustrada</h3>
+          <p>Os fármacos e as doses da urgência, para estudares com calma o que vais precisar de saber depressa.</p>
+          <div class="preco">12,90 €</div>
+          <div class="lojas">
+            <a href="https://payhip.com/b/8Ifvg" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </article>
+
+        <article class="cartao">
+          <img class="capa" src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k800ae4kc8n1tbst1q2cp1v1a.png" alt="Capa de Feridas: Da Avaliação ao Registo" loading="lazy">
+          <span class="tipo">Sebenta</span>
+          <h3>Feridas: Da Avaliação ao Registo</h3>
+          <p>300 páginas para aprenderes a olhar para a ferida, decidir o tratamento e registar.</p>
+          <div class="preco">9,90 €</div>
+          <div class="lojas">
+            <a href="https://payhip.com/b/QpnM8" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </article>
+
+        <article class="cartao">
+          <img class="capa" src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k800c0tm9rk32cn3m1b051gu71a.png" alt="Capa de ECG Sem Medo" loading="lazy">
+          <span class="tipo">Sebenta</span>
+          <h3>ECG Sem Medo</h3>
+          <p>Um método de 8 passos para leres qualquer ECG sempre pela mesma ordem.</p>
+          <div class="preco">9,90 €</div>
+          <div class="lojas">
+            <a href="https://payhip.com/b/0w3Oc" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </article>
+
+        <article class="cartao">
+          <img class="capa" src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k8008urprb1emi15fs16fubae1a.png" alt="Capa de Colheita e Interpretação de Análises Clínicas" loading="lazy">
+          <span class="tipo">Sebenta</span>
+          <h3>Colheita e Interpretação de Análises Clínicas</h3>
+          <p>Como colher bem e como ler os resultados, numa só sebenta ilustrada.</p>
+          <div class="preco">9,90 €</div>
+          <div class="lojas">
+            <a href="https://payhip.com/b/59uhP" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </article>
+
+        <article class="cartao">
+          <img class="capa" src="https://payhip.com/cdn-cgi/image/format=auto,width=600/https://pe56d.s3.amazonaws.com/o_1k800djnh1s3r1l57ifq197lnn11a.png" alt="Capa de Termos de Enfermagem 2026/2027" loading="lazy">
+          <span class="tipo">Sebenta</span>
+          <h3>Termos de Enfermagem 2026/2027</h3>
+          <p>Cerca de 700 termos técnicos e abreviaturas explicados de forma simples.</p>
+          <div class="preco">4,90 €</div>
+          <div class="lojas">
+            <a href="https://payhip.com/b/ZyGNp" target="_blank" rel="noopener">Comprar</a>
           </div>
         </article>
 
       </div>
+      <p class="loja-toda"><a class="btn btn-linha" href="https://payhip.com/amoresumosamoresumoscominfo" target="_blank" rel="noopener">Ver a loja completa</a></p>
     </div>
   </section>
 
