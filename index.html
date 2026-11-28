@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amo Resumos · Resumos de Enfermagem em Português de Portugal</title>
+<meta name="description" content="Sebentas e resumos de enfermagem em português de Portugal, feitos por quem estuda enfermagem. Packs de Anatomia, Fisiologia e Feridas.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --rosa:#f6c9dc; --rosa-forte:#e07aa6; --lilas:#b79be0; --lilas-escuro:#6b4fa0;
+    --creme:#fff8fb; --tinta:#3a2b4f; --suave:#7a6a8c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Nunito",system-ui,sans-serif;color:var(--tinta);background:var(--creme);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+  header{padding:18px 0}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .marca{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Fraunces",serif;font-weight:700;font-size:1.3rem;color:var(--lilas-escuro)}
+  .marca img{width:52px;height:52px;border-radius:50%;object-fit:cover;background:var(--rosa)}
+  nav a{text-decoration:none;font-weight:600;margin-left:20px;color:var(--suave)}
+  nav a:hover{color:var(--lilas-escuro)}
+
+  .hero{padding:56px 0 72px;background:
+      radial-gradient(circle at 85% 20%, rgba(183,155,224,.35), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(246,201,220,.6), transparent 50%)}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .etiqueta{display:inline-block;background:#fff;border:1px solid var(--rosa);color:var(--rosa-forte);font-weight:700;font-size:.85rem;padding:6px 14px;border-radius:99px;margin-bottom:18px}
+  h1{font-family:"Fraunces",serif;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.15;color:var(--lilas-escuro);margin-bottom:18px}
+  .hero p{font-size:1.12rem;color:var(--suave);max-width:520px;margin-bottom:28px}
+  .botoes{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:14px;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-cheio{background:var(--lilas-escuro);color:#fff}
+  .btn-linha{border:2px solid var(--lilas);color:var(--lilas-escuro);background:#fff}
+  .hero-logo{justify-self:center;width:min(300px,80%);aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 20px 50px rgba(107,79,160,.18);display:grid;place-items:center;overflow:hidden;border:8px solid #fff}
+  .hero-logo img{width:100%;height:100%;object-fit:cover}
+
+  section{padding:64px 0}
+  h2{font-family:"Fraunces",serif;font-size:2rem;color:var(--lilas-escuro);margin-bottom:10px}
+  .intro{color:var(--suave);max-width:620px;margin-bottom:36px}
+
+  .produtos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .cartao{background:#fff;border-radius:20px;padding:28px;border:1px solid #f0e4f2;display:flex;flex-direction:column}
+  .cartao .tipo{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--rosa-forte);margin-bottom:8px}
+  .cartao h3{font-family:"Fraunces",serif;font-size:1.35rem;margin-bottom:10px}
+  .cartao p{color:var(--suave);flex:1;margin-bottom:18px}
+  .preco{font-size:1.5rem;font-weight:700;color:var(--lilas-escuro);margin-bottom:16px}
+  .preco s{font-size:1rem;color:#b5a8c2;font-weight:600;margin-left:8px}
+  .lojas{display:flex;gap:10px;flex-wrap:wrap}
+  .lojas a{font-size:.92rem;padding:9px 16px;border-radius:10px;text-decoration:none;font-weight:700;background:var(--rosa);color:var(--tinta)}
+  .lojas a:hover{background:var(--lilas);color:#fff}
+
+  .sobre{background:#fff}
+  .sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .pontos{list-style:none}
+  .pontos li{padding:12px 0 12px 34px;position:relative;border-bottom:1px dashed #eadcf0}
+  .pontos li::before{content:"💜";position:absolute;left:0;top:12px}
+
+  .contacto{text-align:center}
+  .contacto .intro{margin:0 auto 28px}
+  .redes{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+
+  footer{padding:28px 0;text-align:center;color:var(--suave);font-size:.9rem;border-top:1px solid #f0e4f2}
+
+  @media (max-width:760px){
+    .hero .wrap,.sobre .wrap{grid-template-columns:1fr}
+    .hero-logo{order:-1;width:200px}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#"><img src="logo.png" alt="Logótipo Amo Resumos">Amo Resumos</a>
+    <nav>
+      <a href="#sebentas">Sebentas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="etiqueta">🇵🇹 Em português de Portugal</span>
+        <h1>Resumos de enfermagem que dão mesmo vontade de estudar</h1>
+        <p>Sebentas claras, organizadas e bonitas, feitas por quem também anda pelos turnos e pelas frequências. Para estudantes e profissionais de saúde.</p>
+        <div class="botoes">
+          <a class="btn btn-cheio" href="#sebentas">Ver as sebentas</a>
+          <a class="btn btn-linha" href="https://www.instagram.com/amo.resumos.pt/" target="_blank" rel="noopener">Seguir no Instagram</a>
+        </div>
+      </div>
+      <div class="hero-logo"><img src="logo.png" alt="Enfermeira mascote da Amo Resumos"></div>
+    </div>
+  </div>
+
+  <section id="sebentas">
+    <div class="wrap">
+      <h2>As sebentas</h2>
+      <p class="intro">E-books em PDF, para leres no telemóvel, no tablet ou imprimires. Recebes o ficheiro logo depois da compra.</p>
+      <div class="produtos">
+
+        <article class="cartao">
+          <span class="tipo">Pack · 12 sebentas</span>
+          <h3>Pack Anatomia</h3>
+          <p>Os sistemas do corpo humano, um a um, com esquemas e o essencial para chegares à frequência confiante.</p>
+          <div class="preco">29,90 €</div>
+          <div class="lojas">
+            <!-- SUBSTITUIR "#" pelos links reais do produto -->
+            <a href="#" target="_blank" rel="noopener">Comprar na Hotmart</a>
+            <a href="#" target="_blank" rel="noopener">Comprar na Payhip</a>
+          </div>
+        </article>
+
+        <article class="cartao">
+          <span class="tipo">Pack · 17 sebentas</span>
+          <h3>Pack Fisiologia</h3>
+          <p>Como o corpo funciona, explicado de forma simples e ligada à prática de enfermagem.</p>
+          <div class="preco">29,90 € <s>49 €</s></div>
+          <div class="lojas">
+            <a href="#" target="_blank" rel="noopener">Comprar na Hotmart</a>
+            <a href="#" target="_blank" rel="noopener">Comprar na Payhip</a>
+          </div>
+        </article>
+
+        <article class="cartao">
+          <span class="tipo">E-book</span>
+          <h3>Feridas, do olhar à decisão</h3>
+          <p>Da avaliação da ferida à escolha do tratamento: um guia prático para o estágio e para o dia a dia.</p>
+          <div class="preco">16 €</div>
+          <div class="lojas">
+            <a href="#" target="_blank" rel="noopener">Comprar na Hotmart</a>
+            <a href="#" target="_blank" rel="noopener">Comprar na Payhip</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="sobre">
+    <div class="wrap">
+      <div>
+        <h2>Sobre a Amo Resumos</h2>
+        <p class="intro">A Amo Resumos nasceu da vontade de tornar o estudo de enfermagem menos pesado. Cada sebenta é escrita de raiz, em português de Portugal, com a linguagem que se usa nas aulas e nos serviços cá.</p>
+      </div>
+      <ul class="pontos">
+        <li>Conteúdo original, organizado por temas</li>
+        <li>Escrito em português de Portugal, sem adaptações</li>
+        <li>Esquemas e destaques para memorizar mais depressa</li>
+        <li>Stickers e vídeos da nossa enfermeira no Instagram e TikTok</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <div class="wrap">
+      <h2>Fala connosco</h2>
+      <p class="intro">Dúvidas sobre as sebentas ou sobre a compra? Envia um email ou uma mensagem nas redes.</p>
+      <div class="redes">
+        <a class="btn btn-cheio" href="mailto:amoresumos@amoresumoscom.info">amoresumos@amoresumoscom.info</a>
+        <a class="btn btn-linha" href="https://www.instagram.com/amo.resumos.pt/" target="_blank" rel="noopener">Instagram @amo.resumos.pt</a>
+        <a class="btn btn-linha" href="https://www.tiktok.com/@amo.resumos" target="_blank" rel="noopener">TikTok @amo.resumos</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Amo Resumos · Resumos de enfermagem em português de Portugal
+</footer>
+
+</body>
+</html>
