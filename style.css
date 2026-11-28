@@ -1,0 +1,68 @@
+:root{
+  --rosa:#f6c9dc; --rosa-forte:#e07aa6; --lilas:#b79be0; --lilas-escuro:#6b4fa0;
+  --creme:#fff8fb; --tinta:#3a2b4f; --suave:#7a6a8c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Nunito",system-ui,sans-serif;color:var(--tinta);background:var(--creme);line-height:1.65}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.estreito{max-width:760px}
+
+header{padding:18px 0;border-bottom:1px solid #f0e4f2;background:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Fraunces",serif;font-weight:700;font-size:1.3rem;color:var(--lilas-escuro)}
+.marca img{width:48px;height:48px;border-radius:50%;object-fit:cover;background:var(--rosa)}
+nav a{text-decoration:none;font-weight:600;margin-left:18px;color:var(--suave)}
+nav a:hover{color:var(--lilas-escuro)}
+
+h1{font-family:"Fraunces",serif;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.18;color:var(--lilas-escuro);margin-bottom:16px}
+h2{font-family:"Fraunces",serif;font-size:1.6rem;color:var(--lilas-escuro);margin:36px 0 12px}
+h3{font-family:"Fraunces",serif;font-size:1.2rem;margin:22px 0 8px}
+p{margin-bottom:14px}
+main{padding:48px 0 64px}
+.etiqueta{display:inline-block;background:#fff;border:1px solid var(--rosa);color:var(--rosa-forte);font-weight:700;font-size:.85rem;padding:6px 14px;border-radius:99px;margin-bottom:16px}
+.lead{font-size:1.12rem;color:var(--suave)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:14px;transition:transform .15s;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn:hover{transform:translateY(-2px)}
+.btn-cheio{background:var(--lilas-escuro);color:#fff}
+.btn-linha{border:2px solid var(--lilas);color:var(--lilas-escuro);background:#fff}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+
+.produto{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.produto img{width:100%;border-radius:20px;box-shadow:0 20px 50px rgba(107,79,160,.15)}
+.preco{font-size:1.8rem;font-weight:700;color:var(--lilas-escuro)}
+.preco s{font-size:1.1rem;color:#b5a8c2;margin-left:8px}
+.lista{list-style:none;columns:2;column-gap:28px;margin:10px 0 20px}
+.lista li{padding:6px 0 6px 26px;position:relative;break-inside:avoid}
+.lista li::before{content:"💜";position:absolute;left:0;font-size:.85rem;top:8px}
+.caixa{background:#fff;border:1px solid #f0e4f2;border-radius:18px;padding:24px;margin:24px 0}
+.aviso{font-size:.9rem;color:var(--suave);background:#fff;border-left:4px solid var(--lilas);padding:12px 16px;border-radius:8px;margin:20px 0}
+
+.artigos{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin-top:24px}
+.artigo-cartao{background:#fff;border:1px solid #f0e4f2;border-radius:20px;padding:26px;text-decoration:none;display:block}
+.artigo-cartao:hover{border-color:var(--lilas)}
+.artigo-cartao .tipo{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--rosa-forte)}
+.artigo-cartao h3{margin-top:8px}
+.artigo-cartao p{color:var(--suave);margin:0}
+article ol,article ul{margin:0 0 16px 22px}
+article li{margin-bottom:8px}
+.refs p{font-size:.92rem;padding-left:2em;text-indent:-2em}
+
+.quiz-pergunta{font-family:"Fraunces",serif;font-size:1.35rem;margin-bottom:18px}
+.opcoes{display:grid;gap:10px}
+.opcao{text-align:left;background:#fff;border:2px solid #eadcf0;border-radius:14px;padding:14px 18px;font:inherit;cursor:pointer;color:var(--tinta)}
+.opcao:hover{border-color:var(--lilas)}
+.opcao.certa{border-color:#4caf7d;background:#eefaf3}
+.opcao.errada{border-color:#e07a7a;background:#fdeeee}
+.opcao:disabled{cursor:default}
+.progresso{color:var(--suave);font-weight:700;margin-bottom:10px}
+.explicacao{margin-top:14px;color:var(--suave)}
+
+footer{padding:28px 0;text-align:center;color:var(--suave);font-size:.9rem;border-top:1px solid #f0e4f2}
+footer a{margin:0 8px}
+
+@media (max-width:760px){
+  .produto{grid-template-columns:1fr}
+  .lista{columns:1}
+  nav a{margin:0 14px 0 0}
+}

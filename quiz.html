@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz de termos de enfermagem · Amo Resumos</title>
+<meta name="description" content="Testa os teus conhecimentos de termos de enfermagem com 10 perguntas rápidas.">
+<link rel="icon" href="WhatsApp%20Image%202026-11-28%20at%2010.35.05.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="index.html"><img src="WhatsApp%20Image%202026-11-28%20at%2010.35.05.jpeg" alt="Logótipo Amo Resumos">Amo Resumos</a>
+    <nav>
+      <a href="index.html#sebentas">Sebentas</a>
+      <a href="blog.html">Blog</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap estreito">
+    <span class="etiqueta">Quiz</span>
+    <h1>Quanto sabes de termos de enfermagem?</h1>
+    <p class="lead">Dez perguntas rápidas. Escolhe a resposta e vê logo a explicação.</p>
+    <div class="caixa" id="jogo">
+      <div class="progresso" id="progresso"></div>
+      <div class="quiz-pergunta" id="pergunta"></div>
+      <div class="opcoes" id="opcoes"></div>
+      <p class="explicacao" id="explicacao"></p>
+      <button class="btn btn-cheio" id="seguinte" style="display:none" onclick="seguinte()">Pergunta seguinte</button>
+    </div>
+    <div class="caixa" id="fim" style="display:none">
+      <h2 style="margin-top:0" id="resultado"></h2>
+      <p>Queres ter os cerca de 700 termos e abreviaturas de enfermagem explicados numa só sebenta?</p>
+      <div class="botoes" style="margin-bottom:0">
+        <a class="btn btn-cheio" href="https://payhip.com/b/ZyGNp" target="_blank" rel="noopener">Termos de Enfermagem (4,90 €)</a>
+        <button class="btn btn-linha" onclick="recomecar()">Fazer outra vez</button>
+      </div>
+    </div>
+  </div>
+<script>
+const perguntas = [
+  {p:"O que é disúria?", o:["Dor ou ardor ao urinar","Ausência de urina","Sangue na urina","Urinar muitas vezes durante a noite"], c:0, e:"Disúria é a dor ou o desconforto ao urinar."},
+  {p:"O que é oligúria?", o:["Urina com cheiro intenso","Diminuição do volume de urina","Aumento do volume de urina","Dificuldade em iniciar a micção"], c:1, e:"Oligúria é a produção de pouca urina; no adulto, considera-se habitualmente menos de 400 ml em 24 horas."},
+  {p:"Qual é a diferença entre afasia e afonia?", o:["São sinónimos","Afasia é perda da voz; afonia é perda da linguagem","Afasia é alteração da linguagem; afonia é perda da voz","Ambas são alterações da audição"], c:2, e:"Na afasia está alterada a capacidade de compreender ou produzir linguagem; na afonia, a pessoa perde a voz."},
+  {p:"O que é dispneia?", o:["Respiração rápida","Sensação de falta de ar ou dificuldade em respirar","Paragem respiratória","Tosse com expetoração"], c:1, e:"Dispneia é a sensação subjetiva de dificuldade em respirar."},
+  {p:"Uma pessoa adulta com frequência cardíaca de 120 batimentos por minuto, em repouso, tem…", o:["Bradicardia","Taquicardia","Normocardia","Arritmia sinusal respiratória"], c:1, e:"Em repouso, no adulto, acima de 100 bpm chama-se taquicardia."},
+  {p:"O que é hematúria?", o:["Sangue na urina","Sangue nas fezes","Vómito com sangue","Sangue na expetoração"], c:0, e:"Hematúria é a presença de sangue na urina. Sangue no vómito é hematemese; na expetoração, hemoptise."},
+  {p:"O que é cianose?", o:["Coloração amarelada da pele","Coloração azulada da pele e das mucosas","Palidez intensa","Vermelhidão da pele"], c:1, e:"A cianose é a coloração azulada da pele e mucosas, associada a pouco oxigénio no sangue."},
+  {p:"O que é poliúria?", o:["Urinar muitas vezes, em pequenas quantidades","Produção de grande volume de urina","Perda involuntária de urina","Dor na bexiga"], c:1, e:"Poliúria é a produção de um volume de urina aumentado. Urinar muitas vezes em pequenas quantidades é polaquiúria."},
+  {p:"O que significa bradipneia?", o:["Frequência respiratória diminuída","Frequência respiratória aumentada","Ausência de respiração","Respiração ruidosa"], c:0, e:"Bradipneia é uma frequência respiratória abaixo do normal."},
+  {p:"O que é disfagia?", o:["Dificuldade em falar","Dificuldade em engolir","Perda do apetite","Náuseas persistentes"], c:1, e:"Disfagia é a dificuldade em engolir. Dificuldade em articular as palavras é disartria."}
+];
+let i = 0, certas = 0;
+const el = id => document.getElementById(id);
+function mostrar(){
+  const q = perguntas[i];
+  el("progresso").textContent = "Pergunta " + (i+1) + " de " + perguntas.length;
+  el("pergunta").textContent = q.p;
+  el("explicacao").textContent = "";
+  el("seguinte").style.display = "none";
+  const box = el("opcoes"); box.innerHTML = "";
+  q.o.forEach((t, k) => {
+    const b = document.createElement("button");
+    b.className = "opcao"; b.textContent = t;
+    b.onclick = () => responder(k);
+    box.appendChild(b);
+  });
+}
+function responder(k){
+  const q = perguntas[i];
+  const bs = [...document.querySelectorAll(".opcao")];
+  bs.forEach((b, n) => { b.disabled = true; if(n === q.c) b.classList.add("certa"); });
+  if(k === q.c){ certas++; el("explicacao").textContent = "Certo! " + q.e; }
+  else { bs[k].classList.add("errada"); el("explicacao").textContent = "Não é bem assim. " + q.e; }
+  el("seguinte").style.display = "inline-block";
+  el("seguinte").textContent = i < perguntas.length - 1 ? "Pergunta seguinte" : "Ver resultado";
+}
+function seguinte(){
+  i++;
+  if(i < perguntas.length){ mostrar(); return; }
+  el("jogo").style.display = "none";
+  el("fim").style.display = "block";
+  el("resultado").textContent = "Acertaste " + certas + " de " + perguntas.length + ".";
+}
+function recomecar(){ i = 0; certas = 0; el("fim").style.display = "none"; el("jogo").style.display = "block"; mostrar(); }
+mostrar();
+</script>
+</main>
+
+<footer>
+  <p><a href="index.html">Início</a> · <a href="blog.html">Blog</a> · <a href="quiz.html">Quiz</a> · <a href="sobre.html">Sobre</a> · <a href="privacidade.html">Privacidade e contacto</a></p>
+  <p>© 2026 Amo Resumos · Resumos de enfermagem em português de Portugal</p>
+</footer>
+
+</body>
+</html>
